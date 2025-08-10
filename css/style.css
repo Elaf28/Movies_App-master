@@ -169,7 +169,7 @@ body {
   font-weight: 400;
 }
 
-.news .btn {
+.news button {
   outline: 0;
   cursor: pointer;
   background-color: var(--main-color);
@@ -179,7 +179,7 @@ body {
   font-weight: 600;
 }
 
-.news .btn:hover {
+.news button:hover {
   background-color: #fa1216;
 }
 
